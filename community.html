@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Community Challenges - EcoPulse Goa</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Firebase SDKs -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+
+  <!-- jsPDF Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.28/jspdf.plugin.autotable.min.js"></script>
+
+  <!-- Your Firebase config -->
+  <script src="firebase-config.js"></script>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="logo">EcoPulse Goa</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="game.html">Play & Learn</a></li>
+      <li><a href="community.html" class="active" aria-current="page">Challenges</a></li>
+      <li><a href="resources.html">Resources</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Join Community Challenges</h1>
+    <p>Earn points and eco-badges for your actions!</p>
+  </section>
+
+  <!-- Challenges List -->
+  <section class="challenges" aria-label="Active community challenges">
+    <h2>Active Challenges</h2>
+    <ul>
+      <li><strong>🌱 Plastic-Free Week:</strong> Avoid using plastic for 7 days!</li>
+      <li><strong>🏖️ Beach Clean:</strong> Join the group cleanup this Saturday at 7AM!</li>
+      <li><strong>🌱 Home Composting:</strong> Start composting at home and share your progress!</li>
+    </ul>
+  </section>
+
+  <!-- Challenge Signup Form -->
+  <section class="signup">
+  <h2 id="signupTitle">Join a Challenge</h2>
+  <form id="challengeForm" autocomplete="off" aria-describedby="confirmationMsg">
+    <div class="form-group">
+      <input type="text" id="name" name="name" required placeholder=" " />
+      <label for="name">Your Name</label>
+    </div>
+    <div class="form-group">
+      <input type="email" id="email" name="email" required placeholder=" " />
+      <label for="email">Your Email</label>
+    </div>
+    <button type="submit" class="cta" id="joinNowBtn">Join Now</button>
+  </form>
+  <p id="confirmationMsg" role="alert" aria-live="polite"></p>
+  <ul id="signupResponses" aria-live="polite" aria-relevant="additions"></ul>
+  <!-- Centered Download Button: -->
+  <div class="download-btn-container">
+    <button id="downloadBtn" class="cta secondary">Download Participants PDF</button>
+  </div>
+</section>
+
+  <footer>
+    <p>&copy; 2025 EcoPulse Goa. All rights reserved.</p>
+  </footer>
+
+  <!-- Your Custom JS (must be LAST to ensure all loaded) -->
+  <script src="community.js"></script>
+</body>
+</html>

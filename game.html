@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Play & Learn - EcoPulse Goa</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-P8M2EGEV6P"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+    gtag('config', 'G-P8M2EGEV6P');
+  </script>
+  <!-- Google Tag Manager -->
+  <script>
+    (function (w, d, s, l, i) {
+      w[l] = w[l] || [];
+      w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+      var f = d.getElementsByTagName(s)[0],
+        j = d.createElement(s),
+        dl = l != 'dataLayer' ? '&l=' + l : '';
+      j.async = true;
+      j.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-TPQ6XZ8F' + dl;
+      f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-TPQ6XZ8F');
+  </script>
+</head>
+
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript
+    ><iframe
+      src="https://www.googletagmanager.com/ns.html?id=GTM-TPQ6XZ8F"
+      height="0"
+      width="0"
+      style="display: none; visibility: hidden"
+    ></iframe></noscript
+  >
+  <!-- End Google Tag Manager (noscript) -->
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">EcoPulse Goa</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="game.html" class="active">Play & Learn</a></li>
+      <li><a href="community.html">Challenges</a></li>
+      <li><a href="resources.html">Resources</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Sort the Waste!</h1>
+    <p>Drag and drop each waste item into the correct bin. Learn Eco-facts while playing 🎮</p>
+  </section>
+
+  <!-- Game Area -->
+  <section class="game-area">
+    <!-- Score and Feedback -->
+    <div class="score" role="region" aria-live="polite" aria-atomic="true">
+      <h3 id="scoreBoard">Score: 0</h3>
+      <div id="factBox">Drag the items into the correct bins!</div>
+    </div>
+
+    <!-- Bins and Items Containers -->
+    <div class="gameBoard" aria-label="Waste sorting game board">
+      <div class="bin-container" aria-label="Waste bins">
+        <!-- Bins will be inserted here by JS -->
+      </div>
+      <div class="items-container" aria-label="Waste items to sort">
+        <!-- Items will be inserted here by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 EcoPulse Goa. All rights reserved.</p>
+  </footer>
+
+  <!-- Game logic script -->
+  <script src="game.js"></script>
+</body>
+</html>
